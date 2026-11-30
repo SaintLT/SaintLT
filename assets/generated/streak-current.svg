@@ -5,5 +5,5 @@
 <circle cx="145.0" cy="58" r="34" fill="none" stroke="#268BFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="26.7 213.6" transform="rotate(-90 145.0 58)"/>
 <text x="145.0" y="68" font-size="26" font-weight="600" text-anchor="middle" fill="#E6EDF3">1</text>
 <text x="145.0" y="116" font-size="14" font-weight="500" text-anchor="middle" fill="#268BFF">Current streak (days)</text>
-<text x="145.0" y="138" font-size="12" text-anchor="middle" fill="#8B98A5">Nov 28, 2026</text>
+<text x="145.0" y="138" font-size="12" text-anchor="middle" fill="#8B98A5">Nov 30, 2026</text>
 </svg>

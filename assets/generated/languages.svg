@@ -5,11 +5,11 @@
 <rect x="24" y="46" width="28" height="2" rx="1" fill="#268BFF"/>
 <clipPath id="bar"><rect x="24" y="64" width="432" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="64" width="222.07" height="10" fill="#3178c6"/>
-<rect x="246.07" y="64" width="109.83" height="10" fill="#e34c26"/>
-<rect x="355.89" y="64" width="58.42" height="10" fill="#3572A5"/>
-<rect x="414.32" y="64" width="20.72" height="10" fill="#336790"/>
-<rect x="435.04" y="64" width="10.30" height="10" fill="#A97BFF"/>
+<rect x="24.00" y="64" width="222.13" height="10" fill="#3178c6"/>
+<rect x="246.13" y="64" width="109.73" height="10" fill="#e34c26"/>
+<rect x="355.86" y="64" width="58.44" height="10" fill="#3572A5"/>
+<rect x="414.30" y="64" width="20.73" height="10" fill="#336790"/>
+<rect x="435.03" y="64" width="10.31" height="10" fill="#A97BFF"/>
 <rect x="445.34" y="64" width="10.66" height="10" fill="#8B98A5"/>
 </g>
 <circle cx="29" cy="104" r="5" fill="#3178c6"/>

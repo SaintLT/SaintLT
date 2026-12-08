@@ -161,14 +161,14 @@ An offline-first expense tracker designed to turn M-Pesa confirmations into a cl
 <strong>MEDIA DEPARTMENT TICKETING SYSTEM</strong><br>
 <sub><img src="https://img.shields.io/badge/WEB_APP-REACT%20%2B%20SUPABASE-268BFF?style=flat-square" alt="React and Supabase web app"> <img src="https://img.shields.io/badge/STATUS-V1_COMPLETE-238636?style=flat-square" alt="Version 1 complete"></sub>
 
-A role-based ticketing platform for submitting, assigning and tracking technical requests across a media department.
+A web-based help-desk system for a media department, built to manage technical requests from submission through resolution.
 
 **What's inside**
-- Four roles with role-aware dashboards
-- PostgreSQL row-level security
-- Ticket assignment and activity history
-- Reports with CSV export
-- File attachments and request tracking
+- Administrator and Normal User access
+- Secure ticket ownership with PostgreSQL row-level security
+- Ticket assignment, priorities and due-date tracking
+- Automatic overdue and Critical ticket handling
+- File attachments and ticket status history
 
 <img src="https://img.shields.io/badge/React-16365C?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/TypeScript-16365C?style=flat-square" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-16365C?style=flat-square" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-16365C?style=flat-square" alt="PostgreSQL">
 
@@ -224,7 +224,7 @@ A responsive portfolio showcasing my work, technical interests and professional 
 
 ## 🔨 Currently Building
 
-- **MediaDesk** — moving V1 from local testing toward deployment.
+- **MediaDesk** — deployed ticketing platform; refining authentication, email delivery and the supervisor-testing workflow.
 - **Spendwise** — refining the experience and adding useful spending insights.
 - **Netdiag** — exploring UDP scanning, DNSSEC checks and a web interface.
 - **Next up** — deeper work in Linux systems, cybersecurity and financial technology.

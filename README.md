@@ -129,7 +129,7 @@ A command-line toolkit that helps investigate network issues without jumping bet
 
 <img src="https://img.shields.io/badge/Python-16365C?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/DNS-16365C?style=flat-square" alt="DNS"> <img src="https://img.shields.io/badge/TCP%2FIP-16365C?style=flat-square" alt="TCP/IP"> <img src="https://img.shields.io/badge/TLS-16365C?style=flat-square" alt="TLS">
 
-<a href="https://github.com/SaintLT/Netdiag"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-268BFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Netdiag repository"></a>
+<a href="https://github.com/SaintLT/netdiag"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-268BFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Netdiag repository"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -159,7 +159,7 @@ An offline-first expense tracker designed to turn M-Pesa confirmations into a cl
 
 <h3>🎫 MediaDesk</h3>
 <strong>MEDIA DEPARTMENT TICKETING SYSTEM</strong><br>
-<sub><img src="https://img.shields.io/badge/WEB_APP-REACT%20%2B%20SUPABASE-268BFF?style=flat-square" alt="React and Supabase web app"> <img src="https://img.shields.io/badge/STATUS-V1_COMPLETE-238636?style=flat-square" alt="Version 1 complete"></sub>
+<sub><img src="https://img.shields.io/badge/WEB_APP-REACT%20%2B%20SUPABASE-268BFF?style=flat-square" alt="React and Supabase web app"> <img src="https://img.shields.io/badge/STATUS-IN_TESTING-238636?style=flat-square" alt="Version 1 complete"></sub>
 
 A web-based help-desk system for a media department, built to manage technical requests from submission through resolution.
 
@@ -192,7 +192,7 @@ A responsive portfolio showcasing my work, technical interests and professional 
 
 <img src="https://img.shields.io/badge/HTML5-16365C?style=flat-square" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-16365C?style=flat-square" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-16365C?style=flat-square" alt="JavaScript"> <img src="https://img.shields.io/badge/three.js-16365C?style=flat-square" alt="three.js"> <img src="https://img.shields.io/badge/Vercel-16365C?style=flat-square" alt="Vercel">
 
-<a href="https://github.com/SaintLT/Leeroy-Portofolio"><img src="https://img.shields.io/badge/SOURCE_CODE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source code"></a>
+<a href="https://github.com/SaintLT/Leeroy-s-portofolio"><img src="https://img.shields.io/badge/SOURCE_CODE-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source code"></a>
 <a href="https://leeroy-portofolio.vercel.app/"><img src="https://img.shields.io/badge/VIEW_LIVE_SITE-268BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="View live portfolio"></a>
 
 </td>
@@ -224,7 +224,7 @@ A responsive portfolio showcasing my work, technical interests and professional 
 
 ## 🔨 Currently Building
 
-- **MediaDesk** — deployed ticketing platform; refining authentication, email delivery and the supervisor-testing workflow.
+- **MediaDesk** — deployed ticketing platform; refining password recovery and preparing the next round of user testing.
 - **Spendwise** — refining the experience and adding useful spending insights.
 - **Netdiag** — exploring UDP scanning, DNSSEC checks and a web interface.
 - **Next up** — deeper work in Linux systems, cybersecurity and financial technology.

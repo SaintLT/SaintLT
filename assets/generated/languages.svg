@@ -5,29 +5,29 @@
 <rect x="24" y="46" width="28" height="2" rx="1" fill="#268BFF"/>
 <clipPath id="bar"><rect x="24" y="64" width="432" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="64" width="202.10" height="10" fill="#3178c6"/>
-<rect x="226.10" y="64" width="130.16" height="10" fill="#e34c26"/>
-<rect x="356.26" y="64" width="53.17" height="10" fill="#3572A5"/>
-<rect x="409.43" y="64" width="18.86" height="10" fill="#336790"/>
-<rect x="428.29" y="64" width="10.88" height="10" fill="#f1e05a"/>
-<rect x="439.17" y="64" width="16.83" height="10" fill="#8B98A5"/>
+<rect x="24.00" y="64" width="209.15" height="10" fill="#3178c6"/>
+<rect x="233.15" y="64" width="126.20" height="10" fill="#e34c26"/>
+<rect x="359.35" y="64" width="51.52" height="10" fill="#3572A5"/>
+<rect x="410.87" y="64" width="18.28" height="10" fill="#336790"/>
+<rect x="429.15" y="64" width="10.55" height="10" fill="#f1e05a"/>
+<rect x="439.70" y="64" width="16.30" height="10" fill="#8B98A5"/>
 </g>
 <circle cx="29" cy="104" r="5" fill="#3178c6"/>
 <text x="42" y="108" font-size="13" fill="#E6EDF3">TypeScript</text>
-<text x="224" y="108" font-size="13" text-anchor="end" fill="#8B98A5">46.8%</text>
+<text x="224" y="108" font-size="13" text-anchor="end" fill="#8B98A5">48.4%</text>
 <circle cx="29" cy="132" r="5" fill="#e34c26"/>
 <text x="42" y="136" font-size="13" fill="#E6EDF3">HTML</text>
-<text x="224" y="136" font-size="13" text-anchor="end" fill="#8B98A5">30.1%</text>
+<text x="224" y="136" font-size="13" text-anchor="end" fill="#8B98A5">29.2%</text>
 <circle cx="29" cy="160" r="5" fill="#3572A5"/>
 <text x="42" y="164" font-size="13" fill="#E6EDF3">Python</text>
-<text x="224" y="164" font-size="13" text-anchor="end" fill="#8B98A5">12.3%</text>
+<text x="224" y="164" font-size="13" text-anchor="end" fill="#8B98A5">11.9%</text>
 <circle cx="255" cy="104" r="5" fill="#336790"/>
 <text x="268" y="108" font-size="13" fill="#E6EDF3">PLpgSQL</text>
-<text x="450" y="108" font-size="13" text-anchor="end" fill="#8B98A5">4.4%</text>
+<text x="450" y="108" font-size="13" text-anchor="end" fill="#8B98A5">4.2%</text>
 <circle cx="255" cy="132" r="5" fill="#f1e05a"/>
 <text x="268" y="136" font-size="13" fill="#E6EDF3">JavaScript</text>
-<text x="450" y="136" font-size="13" text-anchor="end" fill="#8B98A5">2.5%</text>
+<text x="450" y="136" font-size="13" text-anchor="end" fill="#8B98A5">2.4%</text>
 <circle cx="255" cy="160" r="5" fill="#8B98A5"/>
 <text x="268" y="164" font-size="13" fill="#E6EDF3">Other</text>
-<text x="450" y="164" font-size="13" text-anchor="end" fill="#8B98A5">3.9%</text>
+<text x="450" y="164" font-size="13" text-anchor="end" fill="#8B98A5">3.8%</text>
 </svg>

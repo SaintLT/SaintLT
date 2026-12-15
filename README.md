@@ -158,17 +158,18 @@ An offline-first expense tracker designed to turn M-Pesa confirmations into a cl
 <td width="50%" valign="top">
 
 <h3>🎫 MediaDesk</h3>
-<strong>MEDIA DEPARTMENT TICKETING SYSTEM</strong><br>
-<sub><img src="https://img.shields.io/badge/WEB_APP-REACT%20%2B%20SUPABASE-268BFF?style=flat-square" alt="React and Supabase web app"> <img src="https://img.shields.io/badge/STATUS-IN_TESTING-238636?style=flat-square" alt="Version 1 complete"></sub>
+<strong>DEPARTMENTAL HELP-DESK &amp; TICKETING PLATFORM</strong><br>
+<sub><img src="https://img.shields.io/badge/WEB_APP-REACT%20%2B%20SUPABASE-268BFF?style=flat-square" alt="React and Supabase web app"> <img src="https://img.shields.io/badge/STATUS-LIVE-238636?style=flat-square" alt="Live application"></sub>
 
-A web-based help-desk system for a media department, built to manage technical requests from submission through resolution.
+A deployed ticket management platform for All Saints Cathedral, supporting separate Media and ICT department workflows.
 
 **What's inside**
-- Administrator and Normal User access
-- Secure ticket ownership with PostgreSQL row-level security
-- Ticket assignment, priorities and due-date tracking
-- Automatic overdue and Critical ticket handling
-- File attachments and ticket status history
+- Separate Media and ICT administrator workspaces
+- Department-scoped ticket access enforced by PostgreSQL RLS
+- Staff ticket submission and status tracking
+- Low, Medium and High priorities with overdue indicators
+- Completed-ticket views, reports and file attachments
+- User management and account preferences
 
 <img src="https://img.shields.io/badge/React-16365C?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/TypeScript-16365C?style=flat-square" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-16365C?style=flat-square" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-16365C?style=flat-square" alt="PostgreSQL">
 
@@ -224,7 +225,7 @@ A responsive portfolio showcasing my work, technical interests and professional 
 
 ## 🔨 Currently Building
 
-- **MediaDesk** — deployed ticketing platform; refining password recovery and preparing the next round of user testing.
+- **MediaDesk** — live departmental help-desk platform for Media and ICT, with department-level access controls and streamlined administrator workflows.
 - **Spendwise** — refining the experience and adding useful spending insights.
 - **Netdiag** — exploring UDP scanning, DNSSEC checks and a web interface.
 - **Next up** — deeper work in Linux systems, cybersecurity and financial technology.
